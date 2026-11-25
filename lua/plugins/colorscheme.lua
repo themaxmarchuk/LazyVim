@@ -164,6 +164,7 @@ return {
   },
   {
     "tiagovla/tokyodark.nvim",
+    commit = "659aff3",
     opts = {
       transparent_background = false,
       gamma = 1.00,
@@ -460,5 +461,36 @@ return {
     },
   },
   { "arnauKL/south.nvim" },
+  { "emerald-ocean/emerald-ocean.nvim" },
+  {
+    "carldaws/pluto.nvim",
+    opts = {
+      styles = {
+        comments = {
+          italic = false,
+        },
+      },
+    },
+  },
+  { "frostyfalls/vim-boreal" },
+  {
+    "TRemigi/sinners.nvim",
+    opts = {
+      styles = {
+        comments = { italic = false },
+        keywords = {},
+        functions = {},
+        variables = {},
+        parameters = { italic = true },
+        builtins = { italic = true },
+      },
+    },
+  },
+  { "rwendell/kissa" },
+  { "h-jennings/nushu.nvim" },
+  { "ThorstenRhau/token" },
+  { "steelesh/sotto" },
+  { "diegorezm/caderno.theme" },
+  { "victorze/foo" },
   -- TODO: prune colorschemes in general. only keep the ones you like
 }
