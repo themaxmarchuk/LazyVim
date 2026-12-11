@@ -44,6 +44,20 @@ vim.keymap.del("n", "<S-L>")
 vim.keymap.del("n", "<M-j>")
 vim.keymap.del("n", "<M-k>")
 
+vim.keymap.del("n", "<C-h>")
+vim.keymap.del("n", "<C-j>")
+vim.keymap.del("n", "<C-k>")
+vim.keymap.del("n", "<C-l>")
+
+vim.keymap.set(
+  "n",
+  "<C-l>",
+  "<Cmd>nohlsearch<Bar>diffupdate"
+    .. '<Bar>call nvim_buf_clear_namespace(0, nvim_create_namespace("nvim.multicursor"), 0, -1)'
+    .. "<Bar>normal! <C-L><CR>",
+  { desc = "Redraw / Clear Search / Clear Multicursors" }
+)
+
 -- vim.o.shell = "cmd.exe /K %CMDER_ROOT%\\vendor\\bin\\vscode_init.cmd"
 
 GlobalTerminal = nil --- @type snacks.win
