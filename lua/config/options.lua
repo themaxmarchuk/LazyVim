@@ -106,4 +106,7 @@ vim.o.expandtab = true
 
 vim.o.list = false
 
+-- NOTE: might wanna remove this and allow the default value of 100,
+-- it might lead to better syntax highlighting for some languages in
+-- some colorschemes.
 vim.hl.priorities.semantic_tokens = 95

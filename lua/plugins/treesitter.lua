@@ -1,6 +1,16 @@
 return {
   {
     "nvim-treesitter/nvim-treesitter",
+    init = function()
+      vim.api.nvim_create_autocmd("User", {
+        pattern = "TSUpdate",
+        callback = function()
+          local info = require("nvim-treesitter.parsers").odin.install_info
+          info.url = "https://github.com/BradLewis/tree-sitter-odin"
+          info.revision = "91ecbcc509a171b5f77cf41630a60918bb0ca1e5"
+        end,
+      })
+    end,
     opts = function(_, opts)
       opts.ignore_install = { "help" }
 
